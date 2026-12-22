@@ -1,0 +1,7 @@
+# Normalize line endings and classify SQL files as T-SQL on GitHub
+* text=auto
+*.sql text linguist-language=TSQL
+*.md  text
+*.svg text
+*.txt text
+*.yml text

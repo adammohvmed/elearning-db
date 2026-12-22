@@ -1,0 +1,25 @@
+# SQL Server backups and database files
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.trn
+
+# SSMS, Visual Studio, and editors
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Environment and local secrets
+.env
+.env.*
